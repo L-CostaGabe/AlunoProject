@@ -1,4 +1,3 @@
-package ExAlunoPilha;
 
 public interface TAD_Pilha {
     public boolean isEmpty();
